@@ -1,0 +1,94 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f5f7fa;
+  color: #333;
+  line-height: 1.6;
+}
+
+
+header {
+  background-color: #6e91ae;
+  color: rgb(11, 11, 11);
+  text-align: center;
+  padding: 2rem 1rem;
+}
+
+header .highlight {
+  color: #efd95e;
+}
+
+
+section {
+  padding: 2rem 10%;
+  text-align: center;
+}
+
+h2 {
+  color: #020200;
+  margin-bottom: 1rem;
+}
+
+
+.project-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.5rem;
+}
+
+.project {
+  background: rgb(194, 193, 231);
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  padding: 1.5rem;
+  width: 280px;
+  transition: transform 0.2s;
+}
+
+.project:hover {
+  transform: scale(1.05);
+}
+
+
+.skills-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+  list-style: none;
+  margin-top: 1rem;
+}
+
+.skills-list li {
+  background-color: #c3d3df;
+  color: rgb(8, 8, 8);
+  padding: 0.6rem 1.2rem;
+  border-radius: 20px;
+  font-weight: 500;
+}
+
+
+#contact a {
+  color: #0078d7;
+  text-decoration: none;
+}
+
+#contact a:hover {
+  text-decoration: underline;
+}
+
+
+footer {
+  text-align: center;
+  padding: 1rem;
+  background-color: #b19fe9;
+  margin-top: 2rem;
+  font-size: 0.9rem;
+}
